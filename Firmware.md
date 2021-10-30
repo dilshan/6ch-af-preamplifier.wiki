@@ -4,6 +4,8 @@ The most recommended method to compile the firmware is through the _MPLAB X IDE_
 
 To flash compiled firmware, use _MPLAB IPE_ application with [_PICKit3_](https://microchipdeveloper.com/pickit3:start) (or newer) version of the programmer. 
 
+![ICSP terminal](images/6ch-preamp-icsp.png)
+
 The _ICSP_ terminal locates on the PCB, and it is tested successfully with the _PICKit3_ programmer. 
 
 To flash the microcontroller, follow the steps given below:
