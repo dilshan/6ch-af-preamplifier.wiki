@@ -8,6 +8,8 @@ To flash compiled firmware, use _MPLAB IPE_ application with [_PICKit3_](https:/
 
 The _ICSP_ terminal locates on the PCB, and it is tested successfully with the _PICKit3_ programmer. 
 
+![ICSP pinouts](images/ICSP-pinout.jpg)
+
 To flash the microcontroller, follow the steps given below:
 
 1. Connect the _PICKit3_ programmer to the _ICSP_ terminal located on the PCB.
