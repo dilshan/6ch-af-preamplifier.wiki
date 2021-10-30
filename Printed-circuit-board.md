@@ -18,8 +18,8 @@ PCB of this project is fabricated by using PCBWay. The original version of this 
 3D model of the PCB is illustrated below:
 
 **Front view:**
-![PCB top track layout](images/netclk-pcb-front.jpg)
+![PCB top track layout](images/6ch-opamp-pcb-front.jpg)
 
 **Back view:**
-![PCB bottom track layout](images/netclk-pcb-back.jpg)
+![PCB bottom track layout](images/6ch-opamp-pcb-back.jpg)
 
