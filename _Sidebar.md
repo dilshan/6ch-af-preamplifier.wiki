@@ -1,4 +1,4 @@
-- [Home](/)
+- [Home](https://github.com/dilshan/6ch-af-preamplifier/wiki/)
 - [Bill of materials](Bill-of-materials)
 - [Printed circuit board](Printed-circuit-board)
 - [Schematic of the audio preamplifier](https://github.com/dilshan/6ch-af-preamplifier/blob/main/design/6ch-preamp.pdf)
