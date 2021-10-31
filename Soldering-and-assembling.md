@@ -17,6 +17,8 @@ The most recommended soldering order lists in below:
 13. Transformer cables (_J1_)
 14. Audio input and output cables
 
+## Heatsink
+
 In our prototype, we use a custom heatsink for all the voltage regulators. The recommended heatsink layout is as follows:
 
 ![Heatsink layout](images/heatsink2.jpg)
