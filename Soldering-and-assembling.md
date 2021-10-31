@@ -14,7 +14,7 @@ The most recommended soldering order lists in below:
 10. PT2258 IC or 20-pin IC socket (_U5_)
 11. LM317, LM337, and uA7805 regulators with heatsink (_U1_, _U2_, and _U3_)
 12. Through-hole type Electrolytic capacitors
-13. Transformer cables
+13. Transformer cables (_J1_)
 14. Audio input and output cables
 
 In our prototype, we use a custom heatsink for all the voltage regulators. The recommended heatsink layout is as follows:
