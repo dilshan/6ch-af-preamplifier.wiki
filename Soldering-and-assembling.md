@@ -19,6 +19,6 @@ The most recommended soldering order lists in below:
 
 In our prototype, we use a custom heatsink for all the voltage regulators. The recommended heatsink layout is as follows:
 
-![Heatsink layout](images/heatsink.jpg)
+![Heatsink layout](images/heatsink2.jpg)
 
 To construct this heatsink, we use a generally available 2.5mm, flat Aluminum bar.
