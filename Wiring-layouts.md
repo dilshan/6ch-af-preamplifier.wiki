@@ -50,3 +50,7 @@ The HD44780 based 2x16 character, blue/white LCD is the most suitable LCD for th
 ## Mute button terminal
 
 ![Mute button terminal connections](images/mute-sw.jpg)
+
+## ICSP terminal
+
+ICSP terminal is useful to upload firmware to the PIC16F886 microcontroller. This port and firmware upload process is described in the [Firmware] section of this documentation.
