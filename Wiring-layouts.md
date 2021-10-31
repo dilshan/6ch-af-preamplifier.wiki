@@ -6,6 +6,7 @@ This page describes all the wiring layouts of the 5.1 preamplifier board. The di
 
 For this preamplifier, use a 230V to 2x6V (1A) step-down transformer.
 
+![PSU terminal](images/psu-terminal.jpg)
 
 For all audio inputs and outputs, use a twin-core, audio-grade, screened PVC cable.
 
