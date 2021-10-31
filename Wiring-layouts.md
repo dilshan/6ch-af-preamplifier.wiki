@@ -53,4 +53,4 @@ The HD44780 based 2x16 character, blue/white LCD is the most suitable LCD for th
 
 ## ICSP terminal
 
-ICSP terminal is useful to upload firmware to the PIC16F886 microcontroller. This port and firmware upload process is described in the [Firmware] section of this documentation.
+ICSP terminal is useful to upload firmware to the PIC16F886 microcontroller. This port and firmware upload process is described in the [Firmware](Firmware) section of this documentation.
