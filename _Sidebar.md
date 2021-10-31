@@ -1,0 +1,8 @@
+- [Home](/)
+- [Bill of materials](Bill-of-materials)
+- [Printed circuit board](Printed-circuit-board)
+- [Schematic of the audio preamplifier](https://github.com/dilshan/6ch-af-preamplifier/blob/main/design/6ch-preamp.pdf)
+- [Soldering and assembling](Soldering-and-assembling)
+- [Wiring layouts](Wiring-layouts)
+- [Firmware](Firmware)
+- [License](License)
