@@ -19,7 +19,7 @@ The most recommended soldering order lists in below:
 
 ## Heatsink
 
-In our prototype, we use a custom heatsink for all the voltage regulators. The recommended heatsink layout is as follows:
+In our prototype, we use a custom heatsink for all the voltage regulators. The recommended heatsink (front) layout is as follows:
 
 ![Heatsink layout](images/heatsink2.jpg)
 
