@@ -41,7 +41,7 @@ For all audio inputs and outputs, use a twin-core, audio-grade, screened PVC cab
 
 The HD44780 based 2x16 character, blue/white LCD is the most suitable LCD for this preamplifier. The contrast of the LCD display can adjust using _RV1_ (50K) trimpot. 
 
-[HD44780 LCD terminal connections](images/lcd-1602.jpg)
+![HD44780 LCD terminal connections](images/lcd-1602.jpg)
 
 ## EC11 rotary encoder terminal
 
