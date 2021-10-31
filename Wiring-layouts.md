@@ -26,4 +26,15 @@ For all audio inputs and outputs, use a twin-core, audio-grade, screened PVC cab
 
 ![Audio input connections](images/audio-in.jpg)
 
+### Audio output terminals
+
+- _J12_ (RL) - Rear Right output
+- _J13_ (RR) - Rear Left output
+- _J14_ (FR) - Front Right output
+- _J15_ (FL) - Front Left output
+- _J16_ (SB) - Subwoofer output
+- _J17_ (CE) - Center output
+
+![Audio output connections](images/audio-out.jpg)
+
 The HD44780 based 2x16 character, blue/white LCD is the most suitable LCD for this preamplifier. The contrast of the LCD display can adjust using RV1 (50K) trimpot. 
