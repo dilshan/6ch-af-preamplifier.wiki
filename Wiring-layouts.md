@@ -24,4 +24,6 @@ For all audio inputs and outputs, use a twin-core, audio-grade, screened PVC cab
   - _J10_ - Center input
   - _J11_ - Subwoofer input
 
+![Audio input connections](images/audio-in.jpg)
+
 The HD44780 based 2x16 character, blue/white LCD is the most suitable LCD for this preamplifier. The contrast of the LCD display can adjust using RV1 (50K) trimpot. 
