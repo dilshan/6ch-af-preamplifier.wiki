@@ -3,7 +3,7 @@ The 5.1 preamplifier board uses both surface-mounted and through-hole type compo
 The most recommended soldering order lists in below:
 
 1. PIC16F886 MCU (_U4_)
-2. TL074 and TL072 operational amplifier ICs (_U6_, _U7_, _U8_, and_U9_)
+2. TL074 and TL072 operational amplifier ICs (_U6_, _U7_, _U8_, and _U9_)
 3. All SMD resistors and ceramic capacitors
 4. SMD electrolytic capacitors
 5. Three ground isolation jumpers (_R1_, _R2_, and _R3_)
